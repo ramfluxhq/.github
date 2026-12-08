@@ -58,10 +58,10 @@ are **AGPL-3.0**. The managed plane is never required to self-host.
 
 <div align="center">
 
-Part of the **Span Brain** family — open, self-hostable, yours.
+Part of the **Sylvode** family — open, self-hostable, yours.
 
-[spanbrain.org](https://spanbrain.org) · [openprx](https://openprx.dev) · [fluxpeer](https://fluxpeer.org)
+[sylvode.org](https://sylvode.org) · [openprx](https://openprx.dev) · [fluxpeer](https://fluxpeer.org)
 
-Security: security@spanbrain.org
+Security: info@sylvode.org
 
 </div>
