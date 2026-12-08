@@ -62,6 +62,6 @@ Part of the **Sylvode** family — open, self-hostable, yours.
 
 [sylvode.org](https://sylvode.org) · [openprx](https://openprx.dev) · [fluxpeer](https://fluxpeer.org)
 
-Security: info@sylvode.org
+Security: soc@sylvode.org
 
 </div>
