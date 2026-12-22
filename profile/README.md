@@ -60,7 +60,7 @@ are **AGPL-3.0**. The managed plane is never required to self-host.
 
 Part of the **Sylvode** family — open, self-hostable, yours.
 
-[sylvode.org](https://sylvode.org) · [openprx](https://openprx.dev) · [fluxpeer](https://fluxpeer.org)
+[sylvode.org](https://sylvode.org) · [docs](https://docs.sylvode.org) · [fluxpeer](https://fluxpeer.org)
 
 Security: soc@sylvode.org
 
